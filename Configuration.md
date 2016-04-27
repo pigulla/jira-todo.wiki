@@ -1,6 +1,6 @@
 # Configuration
 
-The command line interface uses [yargs](http://yargs.js.org/) for configuration so it can be configured through various methods including config files and environment variables. Please refer to their [documentation](http://yargs.js.org/docs/) for more details.
+The command line interface uses [yargs](http://yargs.js.org/) for configuration so it can be configured through various methods including config files, your `package.json` and environment variables. Please refer to their [documentation](http://yargs.js.org/docs/) for more details.
 
 ## Your Jira password
 The command line supports setting your Jira password via the [`--jiraPassword`](#--jiraPassword) option. However, this is not advisable because your password is visible to anyone who can access your command line history (or look over your shoulder). Storing the password in a configuration file is slightly better but still generally a bad idea. Instead, it is recommended that you provide the password via a environment variable (`JT_JIRA_PASSWORD`).
