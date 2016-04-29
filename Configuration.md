@@ -42,6 +42,9 @@ Specify the output file to write to. If this option is not set, the output will 
 #### --format
 The desired format of the output. Available options are `checkstyle` and `json`. Defaults to `json`.
 
+#### --logFormat
+The desired format of the log output. Available options are `text` (human-readable) and `json`. Defaults to `json`.
+
 #### --quiet
 If set, no log output will be generated.
 
@@ -60,6 +63,9 @@ The hostname of the Jira server (without the leading `http://`) or a path.
 
 #### --jiraProtocol
 The protocol to use when connecting to the Jira server. Allowed values are `http` and `https`. Defaults to `https`.
+
+#### --jiraPort
+The port of the Jira server. Defaults to 80 (if `--jiraProtocol` is `http`) or 443 (if it is `https`).
 
 #### --jiraUsername
 The username of the Jira account to connect to using basic authentication.
