@@ -2,6 +2,10 @@
 
 The command line interface uses [yargs](http://yargs.js.org/) for configuration so it can be configured through various methods including config files, your `package.json` and environment variables. Please refer to their [documentation](http://yargs.js.org/docs/) for more details.
 
+### Quickstart
+
+To quickest way to get your basic configuration set up is to use the `jt-configure` command. It will ask a series of questions and print your JSON config at the end which you can then copy-and-paste to a config file. And to make your life even easier, it contacts the Jira server and retrieves the list of projects, issue types and issue status so you can interactively select those you want (and don't have to worry about finding out all those numeric ids by hand).
+
 ## Your Jira password
 The command line supports setting your Jira password via the [`--jiraPassword`](#--jiraPassword) option. However, this is not advisable because your password is visible to anyone who can access your command line history (or look over your shoulder). Storing the password in a configuration file is slightly better but still generally a bad idea. Instead, it is recommended that you provide the password via a environment variable (`JT_JIRA_PASSWORD`).
 
