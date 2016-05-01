@@ -4,7 +4,11 @@ The command line interface uses [yargs](http://yargs.js.org/) for configuration 
 
 ### Quickstart
 
-To quickest way to get your basic configuration set up is to use the `jt-configure` command. It will ask a series of questions and print your JSON config at the end which you can then copy-and-paste to a config file. And to make your life even easier, it contacts the Jira server and retrieves the list of projects, issue types and issue status so you can interactively select those you want (and don't have to worry about finding out all those numeric ids by hand).
+To quickest way to get your basic configuration set up is to use the `jt-configure` command. It will ask a series of questions and print your JSON config at the end which you can then copy-and-paste to a config file:
+
+[[configure.png]]
+
+And to make your life even easier, it contacts the Jira server and retrieves the list of projects, issue types and issue status so you can interactively select those you want (and don't have to worry about finding out all those numeric ids by hand).
 
 ## Your Jira password
 The command line supports setting your Jira password via the [`--jiraPassword`](#--jiraPassword) option. However, this is not advisable because your password is visible to anyone who can access your command line history (or look over your shoulder). Storing the password in a configuration file is slightly better but still generally a bad idea. Instead, it is recommended that you provide the password via a environment variable (`JT_JIRA_PASSWORD`).
@@ -44,19 +48,16 @@ By default, `jira-todo` writes its result in JSON format to stdout and logs to s
 Specify the output file to write to. If this option is not set, the output will be written to stdout.
 
 #### --format
-The desired format of the output. Available options are `checkstyle` and `json`. Defaults to `json`.
+The desired format of the output. Available options are `checkstyle`, `json` and `text` (a human-readable format). Defaults to `text`.
 
 #### --logFormat
-The desired format of the log output. Available options are `text` (human-readable) and `json`. Defaults to `json`.
-
-#### --quiet
-If set, no log output will be generated.
+The desired format of the log output. Internally, [`https://www.npmjs.com/package/bunyan-format`](bunyan-format) is used, so the available options are `short`, `long`, `simple`, `json` and `bunyan`. Additionally, `null` can be used to disable logging altogether. Defaults to `null`.
 
 #### --verbose
 Increase the verbosity of the log output (useful for debugging). Can be specified multiple times.
 
 #### --monochrome
-Disable color in log output.
+Disable color for all messages written to stdout.
 
 --- 
 
@@ -72,10 +73,10 @@ The protocol to use when connecting to the Jira server. Allowed values are `http
 The port of the Jira server. Defaults to 80 (if `--jiraProtocol` is `http`) or 443 (if it is `https`).
 
 #### --jiraUsername
-The username of the Jira account to connect to using basic authentication.
+The username of the Jira account to connect to using basic authentication. Do not specify this option if you want to connect anonymously.
 
 #### --jiraPassword
-The password of the Jira account to connect to using basic authentication.
+The password of the Jira account to connect to using basic authentication. Do not specify this option if you want to connect anonymously.
 
 --- 
 
