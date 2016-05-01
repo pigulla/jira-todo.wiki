@@ -6,7 +6,7 @@ The command line interface uses [yargs](http://yargs.js.org/) for configuration 
 
 To quickest way to get your basic configuration set up is to use the `jt-configure` command. It will ask a series of questions and print your JSON config at the end which you can then copy-and-paste to a config file:
 
-[[configure.png]]
+[[images/interactive-configure.png]]
 
 And to make your life even easier, it contacts the Jira server and retrieves the list of projects, issue types and issue status so you can interactively select those you want (and don't have to worry about finding out all those numeric ids by hand).
 
