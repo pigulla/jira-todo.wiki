@@ -13,7 +13,7 @@ And to make your life even easier, it contacts the Jira server and retrieves the
 ## Your Jira password
 The command line supports setting your Jira password via the [`--jiraPassword`](#--jiraPassword) option. However, this is not advisable because your password is visible to anyone who can access your command line history (or look over your shoulder). Storing the password in a configuration file is slightly better but still generally a bad idea. Instead, it is recommended that you provide the password via a environment variable (`JT_JIRA_PASSWORD`).
 
-At this point, jira-todo does not yet support authentication via OAuth. If you absolutely require this, please open an [https://github.com/pigulla/jira-todo/issues](issue) and I will consider adding it in one of the next releases.
+At this point, jira-todo does not yet support authentication via OAuth. If you absolutely require this, please open an [issue](https://github.com/pigulla/jira-todo/issues) and I will consider adding it in one of the next releases.
 
 --- 
 
