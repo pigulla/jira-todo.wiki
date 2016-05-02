@@ -33,7 +33,7 @@ A [glob](https://www.npmjs.com/package/glob) pattern that specifies which files 
 By default, files and directories starting with a dot are ignored. If this option is set, dots are treated as regular characters.
 
 #### --withModules
-If set, the string `node_modules/**/*` is not automatically added to the list of ignored patterns.
+If set, the string `**/node_modules/**/*` is not automatically added to the list of ignored patterns.
 
 #### --keyword
 Define a keyword that will be treated as a 'todo' (case insensitive). Defaults to `todo` and `fixme`. Can be specified multiple times. Keep in mind that specifying this option resets the default, so `jt --keyword bugfix` will no longer trigger on `todo` or `fixme`.
@@ -53,7 +53,7 @@ Specify the output file to write to. If this option is not set, the output will 
 The desired format of the output. Available options are `checkstyle`, `json` and `text` (a human-readable format). Defaults to `text`.
 
 #### --logFormat
-The desired format of the log output. Internally, [`https://www.npmjs.com/package/bunyan-format`](bunyan-format) is used, so the available options are `short`, `long`, `simple`, `json` and `bunyan`. Additionally, `null` can be used to disable logging altogether. Defaults to `null`.
+The desired format of the log output. Internally, [`bunyan-format`](https://www.npmjs.com/package/bunyan-format) is used, so the available options are `short`, `long`, `simple`, `json` and `bunyan`. Additionally, `null` can be used to disable logging altogether. Defaults to `null`.
 
 #### --verbose
 Increase the verbosity of the log output (useful for debugging). Can be specified multiple times.
