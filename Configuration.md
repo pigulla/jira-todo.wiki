@@ -41,6 +41,30 @@ Define a keyword that will be treated as a 'todo' (case insensitive). Defaults t
 #### --config
 Path to a JSON config file to use.
 
+---
+
+### Parser Configuration
+
+The parser options are passed through to [Espree](https://github.com/eslint/espree), please check out their documentation for more details.
+
+#### --sourceType
+The type of script to be parsed, either `module` or `script`.
+
+#### --ecmaVersion
+The ECMAScript version you are using. Valid options are `3`, `5`, `6` and `7`.
+
+#### --jsx
+Enable JSX support.
+
+#### --globalReturn
+Enable return in global scope.
+
+#### --impliedStrict
+Enable implied strict mode.
+
+#### --experimentalObjectRestSpread
+Allow experimental object rest/spread.
+
 --- 
 
 ### Logging and Output
