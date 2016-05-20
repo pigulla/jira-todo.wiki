@@ -38,6 +38,9 @@ If set, the string `**/node_modules/**/*` is not automatically added to the list
 #### --keyword
 Define a keyword that will be treated as a 'todo' (case insensitive). Defaults to `todo` and `fixme`. Can be specified multiple times. Keep in mind that specifying this option resets the default, so `jt --keyword bugfix` will no longer trigger on `todo` or `fixme`.
 
+#### --warnOnly
+If set, terminate with exit code zero even if problems were found (unless an error occurs).
+
 #### --config
 Path to a JSON config file to use.
 
